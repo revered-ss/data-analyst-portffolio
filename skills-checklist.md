@@ -4,7 +4,7 @@ Honest ratings, updated as I learn.
 
 - SQL: none
 - Excel: basic
-- Statistics: intermediate
+- Statistics: basic
 - Data visualization: intermediate
 - Communication: intermediate
 - Presentation: basic
